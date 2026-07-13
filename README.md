@@ -1,5 +1,15 @@
 # seg3503_playground
 
+| Outline   | Value                    |
+| --------- | ------------------------ |
+| Course    | SEG 3503                 |
+| Date      | Summer 2026              |
+| Student   | Ayushi Dosieah       |
+| Email     | adosi005@uottawa.ca      |
+| Professor | Mouhcine Guennoun        |
+| TA        | Mohamed Nefsi            |
+
+### lab1
 
 pour execter java/junit dans windows PowerShell:
 - javac -d out src\Newmath.java src\Main.java
